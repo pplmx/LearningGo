@@ -1,6 +1,6 @@
 module github.com/pplmx/LearningGo/fiber
 
-go 1.22.5
+go 1.25.0
 
 require (
 	github.com/gofiber/fiber/v2 v2.52.5
@@ -21,5 +21,5 @@ require (
 	github.com/valyala/fasthttp v1.55.0 // indirect
 	github.com/valyala/tcplisten v1.0.0 // indirect
 	golang.org/x/sys v0.22.0 // indirect
-	golang.org/x/text v0.16.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
